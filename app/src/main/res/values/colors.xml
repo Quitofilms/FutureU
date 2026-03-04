@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="accent_blue">#007BFF</color>
+    <color name="soft_pink">#FFB6C1</color>
+    <color name="neon_green">#00FF41</color>
+    <color name="pure_red">#FF0000</color>
+    
+    <!-- Unique Item Colors (Vivid, Non-Pastel, Avoiding Forbidden Palette) -->
+    <color name="color_tre">#FF0000</color> <!-- Pure Red -->
+    <color name="color_emdr">#00FF41</color> <!-- Neon Green -->
+    <color name="color_therapy">#007BFF</color> <!-- Pure Blue -->
+    <color name="color_counselling">#FF4500</color> <!-- Orange Red -->
+    <color name="color_crying">#00CED1</color> <!-- Dark Cyan -->
+    <color name="color_gym">#DC143C</color> <!-- Crimson -->
+    <color name="color_breathwork">#0000CD</color> <!-- Medium Blue -->
+</resources>
